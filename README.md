@@ -10,3 +10,5 @@ gn-math
 every game already tab cloaked
 
 easy to setup just fork and deploy to github sites
+
+https://chromewebstore.google.com/detail/games-library/cpollalmdfldlmgddaichobhfpbdiace pulls of off this repository.
